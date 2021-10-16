@@ -2,7 +2,7 @@
 
 <ins>Options</ins>: _no options_
 
-#<ins>Returns</ins>: `response.data.sheets` includes an array of all sheet's info.
+<ins>Returns</ins>: `response.data.sheets` includes an array of all sheet's info.
 
 ```javascript
 gasup.read.gsheet()
