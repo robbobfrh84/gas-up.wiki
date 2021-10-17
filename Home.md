@@ -21,6 +21,8 @@ Welcome to our wiki! Here, you'll find the complete GAS Up client-side javascrip
 
 **Requires**: [Gasup.js](https://github.com/robbobfrh84/gas-up/blob/master/client/Gasup.js) library file to be included in `<head>` of your .html file.
 
+----
+
 ### Example Request
 ```javascript
 gasup.read.sheet({
