@@ -4,8 +4,8 @@ Welcome to our wiki! Here, you'll find the complete GAS Up client-side javascrip
 - The API is structured so that the Google Sheets behave like a Simple database.
 - This consists of the following __scopes__...
 
-__gsheet__ 🗓: 
-- The highest scope level represents the entire google sheet. where only _read_ requests are applied to return a summer of sheets(tabs) within the google sheet.
+__gsheet__ 🗓:  
+The highest scope level represents the entire google sheet. where only _read_ requests are applied to return a summer of sheets(tabs) within the google sheet.
 
 #### __sheet__ 🔖: the default __GAS Up__-type sheet acts like a table in a database, with a key row and ids for each entry. _All_ CRUD operations can be achieved on a table sheet.
 
