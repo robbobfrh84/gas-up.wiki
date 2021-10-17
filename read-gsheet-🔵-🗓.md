@@ -1,40 +1,13 @@
 ## Request Configurations
 
-<ins>Required</ins>
-- __sheetName__ ("string")
+<ins>Required</ins>: Only that the gasup SDK is initialized with sheet __id__
+<ins>Options</ins>: _no options_
+<ins>Returns</ins>: `response.data.sheets` includes an array of all sheet's info.
 
-<ins>Options</ins>
-- __type__ ("string"): "table" or "grid" only. Default is "table"
-- __keys__ ([array] of "strings")
+## Basic JavaScript SDK Example
 
-<ins>Returns</ins>: `response.data.sheet_json` includes sheetId and other info about your new sheet.
-<ins>__NOTE__</ins>: You can create keys after creating a sheet.
-
-## Example with a default "table"-type sheet.
 ```javascript
-gasup.create.sheet({
-  sheetName: "A Cool Default Sheet"
-})
-  .then( response => console.log(response) )
-  .catch( error => console.log(error) )
-```
-
-## Example with __keys__ option to create a "table"-type sheet with 🔑 keys.
-```javascript
-gasup.create.sheet({
-  sheetName: "A Cool Keys Sheet",
-  keys: ["name","color"]
-})
-  .then( response => console.log(response) )
-  .catch( error => console.log(error) )
-```
-
-## Example with __type__ option to create a ➕ "grid"-type sheet.
-```javascript
-gasup.create.sheet({
-  sheetName: "A Cool Grid Sheet",
-  type: "grid"
-})
+gasup.read.gsheet()
   .then( response => console.log(response) )
   .catch( error => console.log(error) )
 ```
