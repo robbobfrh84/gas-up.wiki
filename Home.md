@@ -23,4 +23,5 @@ gasup.read.sheet({
 })
   .then( response => console.log(response.data) )
 ```
-- This `resp` will return a javascript object with an array of rows with individual ids.
+
+This `response` will return a javascript object with an array of rows with individual ids.
