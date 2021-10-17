@@ -15,3 +15,12 @@ __row__ 🚣: The data entries for a sheet table, names of values corrisponding 
 __cells__ 🦠: the cell scope can only be used on grid-type sheets, which are more free form and ridged. Due to the nature of the scope, only _read_ and _update_ requests are needed.
 
 **Requires**: [Gasup.js](https://github.com/robbobfrh84/gas-up/blob/master/client/Gasup.js) library file to be included in `<head>` of your .html file.
+
+### Example Request
+```javascript
+gasup.read.sheet({
+  sheetId: "2039567170"
+})
+  .then( response => console.log(response.data) )
+```
+- This `resp` will return a javascript object with an array of rows with individual ids.
