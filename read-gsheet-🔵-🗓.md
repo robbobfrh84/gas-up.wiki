@@ -19,21 +19,21 @@ gasup.create.sheet({
   .catch( error => console.log(error) )
 ```
 
-## Example with __type__ option to create a "grid"-type sheet.
+## Example with __keys__ option to create a "table"-type sheet with 🔑 keys.
 ```javascript
 gasup.create.sheet({
-  sheetName: "A Cool Grid Sheet",
-  type: "grid"
+  sheetName: "A Cool Keys Sheet",
+  keys: ["name","color"]
 })
   .then( response => console.log(response) )
   .catch( error => console.log(error) )
 ```
 
-## Example with __keys__ option to create a "table"-type sheet with keys.
+## Example with __type__ option to create a ➕ "grid"-type sheet.
 ```javascript
 gasup.create.sheet({
-  sheetName: "A Cool Keys Sheet",
-  keys: ["name","color"]
+  sheetName: "A Cool Grid Sheet",
+  type: "grid"
 })
   .then( response => console.log(response) )
   .catch( error => console.log(error) )
