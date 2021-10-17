@@ -1,6 +1,6 @@
 ## Overview 
 [Home]()  
-[getting started]()  
+[Getting started](https://github.com/robbobfrh84/gas-up/wiki/getting-started)  
 [Anatomy of a GAS Up url request]()
 
 
