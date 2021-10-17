@@ -1,7 +1,6 @@
-Welcome to the gas-up wiki!
+# GAS Up API Documentation
 
-# GAS Up: CRUD API Documentation
-Here, you'll find the complete GAS Up client-side javascript documentation for modifying Google Sheets.
+Welcome to the gas-up wiki! Here, you'll find the complete GAS Up client-side javascript documentation for modifying Google Sheets.
 - The API is structured so that the Google Sheets behave like a Simple database.
 - This consists of the following __scopes__...
 
