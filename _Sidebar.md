@@ -1,7 +1,7 @@
 ## Overview 
 [Home]()  
 [Getting started](https://github.com/robbobfrh84/gas-up/wiki/getting-started)  
-[Anatomy of a GAS Up url request]()
+[Anatomy of a GAS Up url request](https://github.com/robbobfrh84/gas-up/wiki/Anatomy-of-a-GAS-Up-url-request)
 
 
 ### gsheet 🗓
