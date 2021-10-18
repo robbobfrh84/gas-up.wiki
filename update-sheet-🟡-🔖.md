@@ -29,7 +29,7 @@ gasup.update.sheet({
 
 ```javascript
 gasup.update.sheet({
-  sheetId: "2039567170"
+  sheetId: "2039567170",
   type: "table"
 })
   .then( response => console.log(response) )
