@@ -12,7 +12,7 @@
 
 ```javascript
 gasup.read.keys({
-  sheetId: "2039567170",
+  sheetId: "2039567170"
 })
   .then( response => console.log(response) )
   .catch( error => console.log(error) )
