@@ -5,7 +5,7 @@
 
 <ins>Options</ins>: __no options__  
 
-<ins>Returns</ins>: `response.data` includes all key and all rows of sheet.  
+<ins>Returns</ins>: `response.data` includes all keys and all rows of sheet.  
 
 
 # Example
