@@ -1,11 +1,11 @@
 ## Request Configurations
 
 <ins>Required</ins>
-- __sheetName__: "string"
+- __sheetName__ ("string")
 
 <ins>Options</ins>
-- __type__ ("string"): "table" or "grid" only. Default is "table"
 - __keys__ ([array] of "strings")
+- __type__ ( "string" ("table" or "grid" only. Default is "table") )
 
 <ins>Returns</ins>: `response.data.sheet_json` includes sheetId and other info about your new sheet.
 <ins>__NOTE__</ins>: You can create keys after creating a sheet.
