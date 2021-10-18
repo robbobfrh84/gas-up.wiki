@@ -34,7 +34,7 @@ This `response` will return a javascript object with an array of rows with indiv
 
 | request   | required          | options      | Example      |
 | --------- | ----------------- | ------------ | ------------ |
-| 🟢 create    | sheetName     | type | [create sheet](https://github.com/robbobfrh84/gas-up/wiki/create-sheet-%F0%9F%9F%A2-%F0%9F%94%96) |
+| 🟢 create    | sheetName     | type, keys | [create sheet](https://github.com/robbobfrh84/gas-up/wiki/create-sheet-%F0%9F%9F%A2-%F0%9F%94%96) |
 | 🔵 read      | sheetId       | - | [read sheet](https://github.com/robbobfrh84/gas-up/wiki/read-sheet-%F0%9F%94%B5-%F0%9F%94%96)
 | 🟡 update    | sheetId, +(_1 option_) | type, sheetName | [update sheet](https://github.com/robbobfrh84/gas-up/wiki/update-sheet-%F0%9F%9F%A1-%F0%9F%94%96)
 | 🔴 delete    | sheetId | - | [delete sheet](https://github.com/robbobfrh84/gas-up/wiki/delete-sheet-%F0%9F%94%B4-%F0%9F%94%96)
