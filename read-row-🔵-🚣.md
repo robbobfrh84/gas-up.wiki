@@ -2,7 +2,7 @@
 
 <ins>Required</ins>
 - __sheetId__ ("string")
-- __row__ ( {object} key("string") & value("string") )
+- __rowId__ ("string")
 
 <ins>Options</ins>: _no options_
 
