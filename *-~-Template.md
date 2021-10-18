@@ -1,21 +1,15 @@
-## Request Configurations
+# Request Configurations
 
 <ins>Required</ins>
-- __sheetId__ ("string")
-- __sheetName__ ("string")
-- __keys__ ( [array] indexes("strings") )
-- __row__ ( {object} key("string") & value("string") )
 
 <ins>Options</ins>
-- __sheetId__ ("string")
-- __sheetName__ ("string")
-- __keys__ ( [array] indexes("strings") )
-- __type__ ( "string"("table" or "grid" only. Default is "table") )
 
 <ins>Returns</ins>: `response.data.sheet_json` includes sheetId and other info about your new sheet.
+
 <ins>__NOTE__</ins>: You can create keys after creating a sheet.
 
-## Basic Example
+
+# Example
 
 ```javascript
 gasup.X.X({
@@ -24,4 +18,24 @@ gasup.X.X({
   .then( response => console.log(response) )
   .catch( error => console.log(error) )
 ```
+
+
+----
+<ins>Required</ins>
+- __sheetId__ ("string")
+- __sheetName__ ("string")
+- __keys__ ( [array] indexes("strings") )
+- __row__ ( {object} key("string") & value("string") )
+
+<ins>Options</ins>: _no options_
+<ins>Options</ins>
+- __sheetId__ ("string")
+- __sheetName__ ("string")
+- __keys__ ( [array] indexes("strings") )
+- __type__ ( "string"("table" or "grid" only. Default is "table") )
+
+<ins>Returns</ins>: `response.data.sheet_json` includes sheetId and other info about your new sheet.
+
+<ins>__NOTE__</ins>: You can create keys after creating a sheet.
+
 
