@@ -1,4 +1,4 @@
-## Request Configurations
+# Request Configurations
 
 <ins>Required</ins>
 - __sheetName__ ("string")
@@ -12,7 +12,8 @@
 <ins>__NOTE__</ins>: You can create keys after creating a sheet.
 
 
-## Example with a default "table"-type sheet.
+# Example with a default "table"-type sheet.
+
 ```javascript
 gasup.create.sheet({
   sheetName: "A Cool Default Sheet"
@@ -22,7 +23,8 @@ gasup.create.sheet({
 ```
 
 
-## Example with __keys__ option to create a "table"-type sheet with 🔑 keys.
+# Example with __keys__ option to create a "table"-type sheet with 🔑 keys.
+
 ```javascript
 gasup.create.sheet({
   sheetName: "A Cool Keys Sheet",
@@ -33,7 +35,8 @@ gasup.create.sheet({
 ```
 
 
-## Example with __type__ option to create a ➕ "grid"-type sheet.
+# Example with __type__ option to create a ➕ "grid"-type sheet.
+
 ```javascript
 gasup.create.sheet({
   sheetName: "A Cool Grid Sheet",
