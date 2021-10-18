@@ -5,7 +5,7 @@
 
 <ins>Options</ins>: __no options__  
 
-<ins>Returns</ins>: `response.data` includes confirmation about your deleted sheet.
+<ins>Returns</ins>: `response.data` includes confirmation of the deleted sheet.
 
 
 # Example
