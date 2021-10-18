@@ -6,7 +6,7 @@
 
 <ins>Options</ins>: _no options_
 
-<ins>Returns</ins>: `response.data.row` includes confirmation and return of the row created.
+<ins>Returns</ins>: `response.data.row` includes confirmation and return of the row updated.
 
 
 # Example
@@ -14,7 +14,7 @@
 ```javascript
 gasup.update.row({
   sheetId: "2039567170",
-  row: {"name":"Bob","color":"cornflowerblue"}
+  row: { "name":"Bob Main" }
 })
   .then( response => console.log(response) )
   .catch( error => console.log(error) )
