@@ -7,7 +7,7 @@
 <ins>Returns</ins>: `response.data.sheets` includes an array of all sheet's info.
 
 
-# Basic Example
+# Example
 
 ```javascript
 gasup.read.gsheet()
