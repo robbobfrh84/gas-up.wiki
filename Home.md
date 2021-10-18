@@ -45,8 +45,8 @@ This `response` will return a javascript object with an array of rows with indiv
 
 | request   | required          | options      |
 | --------- | ----------------- | ------------ |
-| 🟢 create    | id, sheetName, keys     | type |
-| 🔵 read      | id, sheetId       | - |
+| 🟢 create    | id, sheetName, keys | - |
+| 🔵 read      | id, sheetId | - |
 
 
 ## row 🚣
@@ -54,10 +54,10 @@ This `response` will return a javascript object with an array of rows with indiv
 
 | request   | required          | options      |
 | --------- | ----------------- | ------------ |
-| 🟢 create    | sheetId, row |  |
-| 🔵 read      | ...      |  |
-| 🟡 update     | | |
-| 🔴 delete     | | |
+| 🟢 create    | id, sheetId, row | appendTo |
+| 🔵 read      | sheetId, rowId | - |
+| 🟡 update     | sheetId, rowId, row | - |
+| 🔴 delete     | sheetId, rowId | - |
 
 
 ## cells 🦠
@@ -65,5 +65,5 @@ This `response` will return a javascript object with an array of rows with indiv
 
 | request   | required          | options      |
 | --------- | ----------------- | ------------ |
-| 🔵 read      | ...       | - |
-| 🟡 update     | | |
+| 🔵 read      | sheetId, cells | - |
+| 🟡 update     | sheetId, cells, value | - |
