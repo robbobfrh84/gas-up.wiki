@@ -1,7 +1,7 @@
 # Overview 
 [Home](https://github.com/robbobfrh84/gas-up/wiki)  
 [Getting started](https://github.com/robbobfrh84/gas-up/wiki/getting-started)  
-[Summary of requests](https://github.com/robbobfrh84/gas-up/wiki/summary-of-request) 
+[Summary of requests](https://github.com/robbobfrh84/gas-up/wiki/summary-of-request)  
 [Special "In-sheet" triggers](https://github.com/robbobfrh84/gas-up/wiki/special-in-sheet) 
 
 ### gsheet 🗓
