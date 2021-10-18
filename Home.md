@@ -4,7 +4,7 @@ Welcome to our wiki!
 
 Here, you'll find the complete GAS Up client-side javascript documentation for modifying Google Sheets.
 - The API is structured so that the Google Sheets behave like a Simple database.
-- This consists of the following __scopes__: [gsheet](#gsheet-), [sheet](#sheet-), [keys](#keys-), [row]#(row-), [cells](#cells-).
+- This consists of the following __scopes__: [gsheet](#gsheet-), [sheet](#sheet-), [keys](#keys-), [row](#row-), [cells](#cells-).
 - The following documentation uses the __javascript__ front-end `gasup` __library__.
 - See [getting started]() for a guide for setting up a google sheet and your front-end code.
 
