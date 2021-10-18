@@ -1,1 +1,21 @@
-...
+# Request Configurations
+
+<ins>Required</ins>
+- __sheetId__ ("string")
+- __row__ ( {object} key("string") & value("string") )
+
+<ins>Options</ins>: _no options_
+
+<ins>Returns</ins>: `response.data.row` includes confirmation and return of the row created.
+
+
+# Example
+
+```javascript
+gasup.update.row({
+  sheetId: "2039567170",
+  row: {"name":"Bob","color":"cornflowerblue"}
+})
+  .then( response => console.log(response) )
+  .catch( error => console.log(error) )
+```
