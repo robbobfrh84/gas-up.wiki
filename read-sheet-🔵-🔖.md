@@ -1,7 +1,7 @@
 # Request Configurations
 
 <ins>Required</ins>
-  - __sheetId__ ("string")
+- __sheetId__ ("string")
 
 <ins>Options</ins>: __no options__  
 
