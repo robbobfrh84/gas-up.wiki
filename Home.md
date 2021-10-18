@@ -6,6 +6,7 @@ Here, you'll find the complete GAS Up documentation for modifying Google Sheets 
 - The API is structured so that the Google Sheets behave like a Simple database.
 - This consists of the following __scopes__: [gsheet](#gsheet-), [sheet](#sheet-), [keys](#keys-), [row](#row-), [cells](#cells-).
 - See ["Setting started"](https://github.com/robbobfrh84/gas-up/wiki/getting-started) for a guide to setting up a google sheet and your front-end code to use GAS Up!
+- ...?MAYBE > See ["Summery of requests"]() and make new page and move summery there?
 
 ### Here is an example of a request to create a new sheet. 
 ```javascript
