@@ -23,7 +23,7 @@
 
 | request   | required          | options      |
 | --------- | ----------------- | ------------ |
-| 🟢 create    | id, sheetName, keys | - |
+| 🟢 create    | id, keys | - |
 | 🔵 read      | id, sheetId | - |
 
 
