@@ -14,7 +14,6 @@
 
 ```javascript
 gasup.create.row({
-sheetId: 
   sheetId: "2039567170",
   row: {"name":"Bob","color":"cornflowerblue"}
 })
