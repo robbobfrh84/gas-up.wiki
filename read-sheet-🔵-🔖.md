@@ -2,8 +2,11 @@
 
 <ins>Required</ins>
   - __sheetId__ ("string")
+
 <ins>Options</ins>: __no options__  
+
 <ins>Returns</ins>: `response.data` includes all key and all rows of sheet.  
+
 
 ## Basic Example
 
