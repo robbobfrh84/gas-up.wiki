@@ -3,7 +3,7 @@
 <ins>Required</ins>
 - __cells__ ( "string" in A1 notation form, example("D2:E4") )
   - Optional format ("string" of comma separated start/end cell numbers, example "2,4,2,3"(equal to "D2:E4") )
-- __value__ ( [array] of [arrays]( indexes("strings") ) )
+- __value__ ( [array] of [arrays] indexes("strings") )
 
 <ins>Options</ins>: _no options_
 
