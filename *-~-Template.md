@@ -10,7 +10,7 @@
 - __sheetId__ ("string")
 - __sheetName__ ("string")
 - __keys__ ( [array] indexes("strings") )
-- __type__: "string"("table" or "grid" only. Default is "table")
+- __type__ ( "string"("table" or "grid" only. Default is "table") )
 
 <ins>Returns</ins>: `response.data.sheet_json` includes sheetId and other info about your new sheet.
 <ins>__NOTE__</ins>: You can create keys after creating a sheet.
