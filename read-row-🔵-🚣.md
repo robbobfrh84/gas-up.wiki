@@ -13,7 +13,6 @@
 
 ```javascript
 gasup.read.row({
-sheetId: 
   sheetId: "2039567170",
   rowId: "r_MUF8p7lw_kuw4jwkx"
 })
