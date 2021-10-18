@@ -1,13 +1,13 @@
 ## Request Configurations
 
 <ins>Required</ins>
-- __sheetId__: ("string")
+- __sheetId__ ("string")
 - __sheetName__ ("string")
 - __keys__ ( [array] indexes("strings") )
 - __row__ ( {object} key("string") & value("string") )
 
 <ins>Options</ins>
-- __sheetId__: ("string")
+- __sheetId__ ("string")
 - __sheetName__ ("string")
 - __keys__ ( [array] indexes("strings") )
 - __type__: "string"("table" or "grid" only. Default is "table")
