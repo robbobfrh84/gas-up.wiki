@@ -16,6 +16,9 @@ gasup.read.sheet({
   .then( response => console.log(response.data) )
 ```
 
+----
+# Summery of all requests
+
 ## gsheet 🗓
 - The highest scope level represents the entire google sheet. where only _read_ requests are applied to return a summer of sheets(tabs) within the google sheet.
 
