@@ -6,7 +6,7 @@
 
 <ins>Options</ins>: _no options_
 
-<ins>Returns</ins>: `response.data` includes confirmation and list of current keys.
+<ins>Returns</ins>: `response.data.keys` includes an array of current keys.
 
 
 # Example
