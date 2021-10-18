@@ -2,6 +2,7 @@
 
 <ins>Required</ins>
 - __sheetName__ ("string")
+- __sheetId__ ("string")
 
 <ins>Options</ins>
 - __type__ ("string"): "table" or "grid" only. Default is "table"
