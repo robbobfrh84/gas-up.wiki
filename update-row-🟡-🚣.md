@@ -15,7 +15,7 @@
 ```javascript
 gasup.update.row({
   sheetId: "2039567170",
-  rowId: "r_MUF8p7lw_kuw4jwkx"
+  rowId: "r_MUF8p7lw_kuw4jwkx",
   row: { "name":"Bob Main" }
 })
   .then( response => console.log(response) )
