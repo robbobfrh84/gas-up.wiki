@@ -10,7 +10,7 @@
 <ins>Returns</ins>: `response.data.sheet_json` includes sheetId and other info about your new sheet.
 <ins>__NOTE__</ins>: You can create keys after creating a sheet.
 
-## Basic JavaScript SDK Example
+## Basic Example
 
 ```javascript
 gasup.X.X({
