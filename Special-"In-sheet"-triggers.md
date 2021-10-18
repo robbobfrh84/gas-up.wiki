@@ -1,4 +1,3 @@
-### Overview
 There are a few special GAS Up "magic words" and behavior for when you manually enter data into a GAS Up "table"-type sheet. 
 
 ### Create a new row 
