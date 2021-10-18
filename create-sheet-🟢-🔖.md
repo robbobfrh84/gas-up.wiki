@@ -8,7 +8,9 @@
 - __type__ ( "string" ("table" or "grid" only. Default is "table") )
 
 <ins>Returns</ins>: `response.data.sheet_json` includes sheetId and other info about your new sheet.
+
 <ins>__NOTE__</ins>: You can create keys after creating a sheet.
+
 
 ## Example with a default "table"-type sheet.
 ```javascript
@@ -19,6 +21,7 @@ gasup.create.sheet({
   .catch( error => console.log(error) )
 ```
 
+
 ## Example with __keys__ option to create a "table"-type sheet with 🔑 keys.
 ```javascript
 gasup.create.sheet({
@@ -28,6 +31,7 @@ gasup.create.sheet({
   .then( response => console.log(response) )
   .catch( error => console.log(error) )
 ```
+
 
 ## Example with __type__ option to create a ➕ "grid"-type sheet.
 ```javascript
