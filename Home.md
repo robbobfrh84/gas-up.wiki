@@ -1,4 +1,4 @@
-# GAS Up API Documentation
+# GAS Up Documentation
 
 Welcome to our wiki! 
 
