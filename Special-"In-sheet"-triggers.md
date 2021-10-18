@@ -8,5 +8,6 @@ Creating a new `row` to work with the GAS API is as simple as typing and enterin
 When you want to delete a row within a "table"-type sheet. 
 - Find the row you want to delete 
 - Click to type in the "_Id" column
-- type and enter `del` in that cell.
+- Type `del` into that cell, replacing the rowId completely.
+- After a second or two, you should see the entire row clear. 
 
