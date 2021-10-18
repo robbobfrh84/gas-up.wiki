@@ -12,8 +12,6 @@
 
 <ins>Returns</ins>: `response.data` includes confirmation about your updated sheet.
 
-<ins>__NOTE__</ins>: You can create keys after creating a sheet.
-
 
 # Update sheetName example
 
