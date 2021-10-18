@@ -23,8 +23,8 @@
 
 | request   | required          | options      |
 | --------- | ----------------- | ------------ |
-| 🟢 create    | id, keys | - |
-| 🔵 read      | id, sheetId | - |
+| 🟢 create    | sheetId, keys | - |
+| 🔵 read      | sheetId | - |
 
 
 ## row 🚣
@@ -32,7 +32,7 @@
 
 | request   | required          | options      |
 | --------- | ----------------- | ------------ |
-| 🟢 create    | id, sheetId, row | appendTo |
+| 🟢 create    | sheetId, row | appendTo |
 | 🔵 read      | sheetId, rowId | - |
 | 🟡 update     | sheetId, rowId, row | - |
 | 🔴 delete     | sheetId, rowId | - |
