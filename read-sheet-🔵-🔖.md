@@ -1,4 +1,4 @@
-## Request Configurations
+# Request Configurations
 
 <ins>Required</ins>
   - __sheetId__ ("string")
@@ -8,7 +8,7 @@
 <ins>Returns</ins>: `response.data` includes all key and all rows of sheet.  
 
 
-## Basic Example
+# Example
 
 ```javascript
 gasup.read.sheet({
