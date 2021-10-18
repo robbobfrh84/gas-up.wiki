@@ -7,7 +7,7 @@ Here, you'll find the complete GAS Up documentation for modifying Google Sheets 
 - See ["Summery of requests"](https://github.com/robbobfrh84/gas-up/wiki/Summary-of-request) for a quick reference to the API.
 
 
-### Here is an example of setting up the client-side `gasup` library.
+### Example of setting up the client-side `gasup` library.
 
 ```javascript
 const deployId = "AKfycbx2I_khrgqjxp0mJWYhk46mm3q4HF_rKzlVap1EweR1A3V2ybvByhxxnbW1uROD2vdF"
@@ -18,7 +18,7 @@ const gasup = new Gasup({
 ```
 
 
-### And, here is an example of a request to __create__ a new __sheet__ after set up. 
+### Example of a request to __create__ a new __sheet__ 
 ```javascript
 gasup.read.sheet({
   sheetId: "2039567170"
