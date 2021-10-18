@@ -1,6 +1,6 @@
 
 ## gsheet 🗓
-- The highest scope level represents the entire google sheet. where only _read_ requests are applied to return a summer of sheets(tabs) within the google sheet.
+- The highest scope level represents the entire google sheet. Only _read_ requests are available. Read sheets will return a summary of all sheets(tabs) within the google sheet.
 
 | request   | required          | options      | example      |
 | --------- | ----------------- | ------------ | ------------ |
