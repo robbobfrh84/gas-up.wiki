@@ -8,7 +8,7 @@ Here, you'll find the complete GAS Up client-side javascript documentation for m
 - The following documentation uses the __javascript__ front-end `gasup` __library__.
 - See ["Setting started"](https://github.com/robbobfrh84/gas-up/wiki/getting-started) for a guide to setting up a google sheet and your front-end code to use GAS Up!
 
-### Example Request
+### Here is an example of a request to create a new sheet. 
 ```javascript
 gasup.read.sheet({
   sheetId: "2039567170"
