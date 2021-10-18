@@ -23,7 +23,7 @@ gasup.create.sheet({
 ```
 
 
-# Example with __keys__ option to create a "table"-type sheet with 🔑 keys.
+# Example with __keys__ option creates a "table"-type sheet with 🔑 keys.
 
 ```javascript
 gasup.create.sheet({
