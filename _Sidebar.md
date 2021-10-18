@@ -2,6 +2,7 @@
 [Home](https://github.com/robbobfrh84/gas-up/wiki)  
 [Getting started](https://github.com/robbobfrh84/gas-up/wiki/getting-started)  
 [Summary of requests](https://github.com/robbobfrh84/gas-up/wiki/summary-of-request) 
+[Special "In-sheet" triggers](https://github.com/robbobfrh84/gas-up/wiki/special-in-sheet) 
 
 ### gsheet 🗓
 [🔵 read gsheet](https://github.com/robbobfrh84/gas-up/wiki/read-gsheet-%F0%9F%94%B5-%F0%9F%97%93)  
