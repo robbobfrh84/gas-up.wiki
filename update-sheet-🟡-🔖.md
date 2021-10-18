@@ -17,7 +17,7 @@
 
 ```javascript
 gasup.update.sheet({
-  sheetId: "2039567170"
+  sheetId: "2039567170",
   sheetName: "A NEW Sheet name!"
 })
   .then( response => console.log(response) )
