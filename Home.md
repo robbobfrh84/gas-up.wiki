@@ -15,7 +15,7 @@ Welcome to our GAS Up Documentation!
 ```html
   <script src="https://github.com/robbobfrh84/gas-up/blob/master/client/Gasup.js"></script>
 ```
-- Javascript
+- Instantiate Javascript
 ```javascript
 const deployId = "AKfycbx2I_khrgqjxp0mJWYhk46mm3q4HF_rKzlVap1EweR1A3V2ybvByhxxnbW1uROD2vdF"
 
