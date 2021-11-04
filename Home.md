@@ -11,7 +11,11 @@ Welcome to our GAS Up Documentation!
 
 
 ### Example of client-side `gasup` library setup.
-
+Place library in html head
+```html
+  <script src="https://github.com/robbobfrh84/gas-up/blob/master/client/Gasup.js"></script>
+```
+Javascript
 ```javascript
 const deployId = "AKfycbx2I_khrgqjxp0mJWYhk46mm3q4HF_rKzlVap1EweR1A3V2ybvByhxxnbW1uROD2vdF"
 
