@@ -10,7 +10,7 @@ Welcome to our GAS Up Documentation!
 - See ["Summery of requests"](https://github.com/robbobfrh84/gas-up/wiki/Summary-of-request) for a quick reference to the complete API.
 
 
-### Example of setting up the client-side `gasup` library.
+### Example of client-side `gasup` library setup.
 
 ```javascript
 const deployId = "AKfycbx2I_khrgqjxp0mJWYhk46mm3q4HF_rKzlVap1EweR1A3V2ybvByhxxnbW1uROD2vdF"
