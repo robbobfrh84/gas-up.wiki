@@ -22,7 +22,7 @@ _Prerequisites: GAS Up uses Google Sheets and Google Apps Scripts, you'll need t
 
 ----
 # Create your client-side web app code 🚀
-Now that you've created a few GAS Up sheets, we can generate some front-end code to start Reading and updating your sheets!
+Now that you've created a few GAS Up sheets, we can generate some front-end code to start reading and updating your sheets!
 - Select: Add-ons  > GAS Up Starter > Web app examples > GAS Up Starter and download your generated `gas-up-starter.html` file.
 
 
