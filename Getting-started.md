@@ -25,6 +25,17 @@ _Prerequisites: GAS Up uses Google Sheets and Google Apps Scripts, you'll need t
 Now that you've created a few GAS Up sheets, we can generate some front-end code to start reading and updating your sheets!
 - Select: Add-ons  > GAS Up Starter > Web app examples > GAS Up Starter and download your generated `gas-up-starter.html` file.
 
+### Let's see what this App does!
+Opening the HTML file you just downloaded in your browser will show very ugly/raw webpage. But, this webpage is connected to your google sheet! You now have a sample of a few requests to build-on.
+- [read gsheet](https://github.com/robbobfrh84/gas-up/wiki/read-gsheet-%F0%9F%94%B5-%F0%9F%97%93) 
+- [create sheet](https://github.com/robbobfrh84/gas-up/wiki/create-sheet-%F0%9F%9F%A2-%F0%9F%94%96) 
+- [read sheet](https://github.com/robbobfrh84/gas-up/wiki/read-sheet-%F0%9F%94%B5-%F0%9F%94%96) 
+  - NOTE: to create a new sheet, you'll need get your sheet's ID. 
+  - You can press the "Read Google Sheet" button on your web app and find the `sheetid` in the response textarea(example: `1356728355`).
+  - This can be found at the end of the url when you have the sheet's tab selected in your Google Sheet. 
+- [create row](https://github.com/robbobfrh84/gas-up/wiki/create-row-%F0%9F%9F%A2-%F0%9F%9A%A3) 
+  - NOTE: you'll also need your `sheetId` for this request as well. 
 
+The app simple just shows you the returned javascript object. But as a front-end developer, you'll now have all the data you need to make this duckling 🐥 a swan 🦢!
 
  
