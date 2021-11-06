@@ -22,14 +22,13 @@ _Prerequisites: GAS Up uses Google Sheets and Google Apps Scripts, you'll need t
 - Selecting either option will allow you to crate and name a new GAS Up sheet. 
 
 ## the GAS Up menu
-- Add-ons  >  GAS Up Starter
-  - **Create /*Root sheet** > ...wip...to write
-  - **Create Sheet** > ...wip...to write
-    - **Table** > ...wip...to write
-    - **Grid** > ...wip...to write
-  - **Web app examples** > ...wip...to write
-    - **GAS Up Starter** > ...wip...to write
-
+The GAS Up menu, located in the Add-ons tab, consists of the following actions.
+- **Create /*Root sheet** > ...wip...to write
+- **Create Sheet** > ...wip...to write
+  - **Table** > ...wip...to write
+  - **Grid** > ...wip...to write
+- **Web app examples** > ...wip...to write
+  - **GAS Up Starter** > ...wip...to write
 
 
 ----
