@@ -20,6 +20,17 @@ _Prerequisites: GAS Up uses Google Sheets and Google Apps Scripts, you'll need t
 - Select: Add-ons  >  GAS Up Starter > Create sheet. You'll now see both a "Table" and "Grid" Option. 
 - Selecting either option will allow you to crate and name a new GAS Up sheet. 
 
+## the GAS Up menu
+- Add-ons  >  GAS Up Starter
+  - **Create /*Root sheet** > ...wip...to write
+  - **Create Sheet** > ...wip...to write
+    - **Table** > ...wip...to write
+    - **Grid** > ...wip...to write
+  - **Web app examples** > ...wip...to write
+    - **GAS Up Starter** > ...wip...to write
+
+
+
 ----
 # Create your client-side web app code 🚀
 Now that you've created a few GAS Up sheets, we can generate some front-end code to start reading and updating your sheets!
