@@ -33,6 +33,8 @@ Opening the HTML file you just downloaded in your browser will show very ugly/ra
 
 The app simple just shows you the returned javascript object. But as a front-end developer, you'll now have all the data you need to make this duckling 🐥 a swan 🦢!
 
+NOTE: Remember, the sheet you're attempting to modify from the client-side **must** be a "table"-type sheet. 
+
 ---- 
 
 OK Bob note... 
