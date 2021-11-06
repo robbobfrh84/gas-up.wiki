@@ -17,7 +17,7 @@ _Prerequisites: GAS Up uses Google Sheets and Google Apps Scripts, you'll need t
   - This sheet has info about your sheets, Google Apps Script, and resources for your GAS Stack development 🏗 !
 
 ### Create a new GAS Up table and grid sheet.
-⚠️ Note: you must create new sheets using this menu, The API needs to "know" the sheet is a GAS Up sheet.
+🚨 Note: you must create new sheets using this menu, The API needs to "know" the sheet is a GAS Up sheet.
 - Select: Add-ons  >  GAS Up Starter > Create sheet. You'll now see both a "Table" and "Grid" Option. 
 - Selecting either option will allow you to crate and name a new GAS Up sheet. 
 
