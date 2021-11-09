@@ -26,7 +26,7 @@ The GAS Up menu, located in the Add-ons tab, consists of the following actions.
 - **Create /*Root sheet** > ...wip...to write
 - **Create Sheet** > ...wip...to write
   - **Table** > ...wip...to write
-  - **Grid** > ...wip...to write
+  - **Grid** > ...wip...to write (BOB say that this isn't fully documented)
 - **Web app examples** > ...wip...to write
   - **GAS Up Starter** > ...wip...to write
 
