@@ -12,7 +12,7 @@ _Prerequisites: GAS Up uses Google Sheets and Google Apps Scripts, you'll need t
   - This is not as scary as it sounds. Since you created a copy, this is now your app, and you are giving yourself authorization to use your app 😜!
 
 ### Create a root sheet 
-- After Authorized, select(again): 👆 **Add-ons**  >  **GAS Up Starter**  >  **Create \*Root sheet**
+- After Authorized, select(again): **Add-ons**  >  **GAS Up Starter**  >  **Create \*Root sheet**
   - After the process finishes, look below to find the new tab *GAS Up Root.
   - This sheet has info about your sheets, Google Apps Script, and resources for your GAS Stack development 🏗 !
 
