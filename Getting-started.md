@@ -17,18 +17,20 @@ _Prerequisites: GAS Up uses Google Sheets and Google Apps Scripts, you'll need t
   - This sheet has info about your sheets, Google Apps Script, and resources for your GAS Stack development 🏗 !
 
 ### Create a new GAS Up table and grid sheet.
-🚨 Note: you must create new sheets using this menu, The API needs to "know" the sheet is a GAS Up sheet.
-- Select: Add-ons  >  GAS Up Starter > Create sheet. You'll now see both a "Table" and "Grid" Option. 
+- Select: Add-ons > GAS Up Starter > Create sheet. You'll now see both a "Table" and "Grid" Option. 
 - Selecting either option will allow you to crate and name a new GAS Up sheet. 
+- For this example, let's create a "Table" sheet.
+
+🚨 WARNING: you **MUST** create new sheets using the **GAS Up menu**, The API needs to "know" the sheet is a GAS Up sheet. 
 
 ## the GAS Up menu
 The GAS Up menu, located in the Add-ons tab, consists of the following actions.
-- **Create \*Root sheet** > ...wip...to write
-- **Create Sheet** > ...wip...to write
-  - **Table** > ...wip...to write
-  - **Grid** > ...wip...to write (BOB say that this isn't fully documented)
-- **Web app examples** > ...wip...to write
-  - **GAS Up Starter** > ...wip...to write
+- **Create \*Root sheet** > Creates a "Table"-type sheet with some useful info about your GAS Up application.
+- **Create Sheet** >
+  - **Table** > The default sheet-type, behaves _like_ simple database with CRUD requests, keys and entries.
+  - **Grid** > The other sheet option is more open-form. addressing the sheet directly, like a grid.
+- **Web app examples** > 
+  - **GAS Up Starter** > Generates a front-end starter app with ready-to-go client-side code configured to this sheet. Keep reading for more about this! 
 
 
 ----
