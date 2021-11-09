@@ -6,9 +6,9 @@ Welcome to our GAS Up Documentation!
 
 - The API is structured so that the Google Sheets behave like a Simple database.
 - This consists of the following __scopes__: gsheet, sheet, keys, row, cells.
-- See ["Setting started"](https://github.com/robbobfrh84/gas-up/wiki/getting-started) for setting up a google sheet and your front-end code to use GAS Up!
-- See ["Summery of requests"](https://github.com/robbobfrh84/gas-up/wiki/Summary-of-request) for a quick reference to the complete API.
-- See ["Special \"in-sheet\" triggers"](https://github.com/robbobfrh84/gas-up/wiki/Special-%22in-sheet%22-triggers) for a quick reference to the complete API.
+- See [Setting started](https://github.com/robbobfrh84/gas-up/wiki/getting-started) for setting up a google sheet and your front-end code to use GAS Up!
+- See [Summery of requests](https://github.com/robbobfrh84/gas-up/wiki/Summary-of-request) for a quick reference to the complete API.
+- See [Special "in-sheet" triggers](https://github.com/robbobfrh84/gas-up/wiki/Special-%22in-sheet%22-triggers) for a quick reference to the complete API.
 
 
 ### Example of client-side `gasup` library setup.
