@@ -36,7 +36,7 @@ The GAS Up menu, located in the Add-ons tab, consists of the following actions.
 ----
 # Create your client-side web app code 🚀
 
-Before generating your code. Let's make sure that your google sheet is open to the public API requests, so it can be changed by the front end. To do this...
+Before generating your code. Let's make sure that your google sheet is open to for public API requests, so it can be changed by the front end. To do this...
 - With your spreadsheet open, find and press the **Share** button. 
 - Under the **Get Link** section, find the **Change to anyone with a link** button 
 - Now, select the **Viewer** dropdown, select: **Editor**
