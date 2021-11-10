@@ -45,3 +45,14 @@ gasup.create.sheet({
   .then( response => console.log(response) )
   .catch( error => console.log(error) )
 ```
+
+### Example response
+```
+{
+  "id": "1ut8EMPxnhMEs2WDjDK9FJlg6m8CZHCRHnfrGcuW0tag",
+  "sheetName": "table 1",
+  "message": "Successfully created sheet",
+  "sheetId": 1890276855,
+  "sheet_json": "{\"sheet_metaData\":{\"type\":\"table\"},\"state\":{}}"
+}
+```
