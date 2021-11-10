@@ -35,7 +35,13 @@ The GAS Up menu, located in the Add-ons tab, consists of the following actions.
 
 ----
 # Create your client-side web app code 🚀
-Now that you've created a GAS Up sheet, we can generate some front-end code to start reading and updating your sheet!
+
+Before generating your code. Let's make sure that your google sheet is open to the public API requests, so it can be changed by the front end. To do this...
+- With your spreadsheet open, find and press the **Share** button. 
+- Under the **Get Link** section, find the **Change to anyone with a link** button 
+- Now, select the **Viewer** dropdown, select: **Editor**
+
+Now that you've created a GAS Up sheet that can be edited by the API, we can generate some front-end code to start reading and updating your sheet!
 - Select: **Add-ons** > **GAS Up** > **Web app examples** > **GAS Up Starter** and download your generated `gas-up-starter.html` file.
 
 ### Now, let's see what this app does!
