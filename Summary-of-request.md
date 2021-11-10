@@ -8,7 +8,7 @@
 
 
 ## sheet 🔖
-- The default __GAS Up__-type sheet acts like a table in a database, with a key row and ids for each entry. _All_ CRUD operations can be achieved on a table sheet.
+- The default __GAS Up__-type sheet acts like a table in a database, with a key row and ids for each entry. 
 
 | request   | required          | options      | Example      |
 | --------- | ----------------- | ------------ | ------------ |
@@ -28,7 +28,7 @@
 
 
 ## row 🚣
-- The data entries for a sheet table, names of values corrisponding with key row. Generated with a unique id. _All_ CRUD operations can be achieved on a row.
+- The data entries for a sheet table, names of values corrisponding with key row. Generated with a unique id. 
 
 | request   | required          | options      | Example      |
 | --------- | ----------------- | ------------ | ------------ |
