@@ -6,7 +6,7 @@ _Prerequisites: GAS Up uses Google Sheets and Google Apps Scripts, you'll need t
 - Select: **__File__** > **__Make A Copy__** (You can rename the sheet after it's copied)
 
 ### Authenticate your Google Sheet
-- After copied, select: **Add-ons** > **GAS Up** > **Create \*Root sheet** (NOTE: you may need to refresh browser if tab dosn't show at first)
+- After copied, select: **Extensions** > **GAS Up** > **Create \*Root sheet** (NOTE: you may need to refresh browser if tab dosn't show at first)
   - On your first GAS Up operation, you'll need to authorize access to your sheet.
   - Make sure to look for the "advanced" button to allow access.
   - This is not as scary as it sounds. Since you created a copy, this is now your app, and you are giving yourself authorization to use your app 😜!
