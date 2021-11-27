@@ -17,20 +17,23 @@ _Prerequisites: GAS Up uses Google Sheets and Google Apps Scripts, you'll need t
   - This sheet has info about your sheets, Google Apps Script, and resources for your GAS U[ development 🏗 !
 
 ### Create a new GAS Up table and grid sheet.
-- Select: **Add-ons** > **GAS Up** > **Create sheet**. You'll now see both a **"Table"** and **"Grid"** option. 
+- Select: **Extensions** > **GAS Up** > **Create sheet**. You'll now see both a **"Table"** and **"Grid"** option. 
 - Selecting either option will allow you to crate and name a new GAS Up sheet. 
 - For this example, let's create a "Table" sheet.
 
 🚨 WARNING: you **MUST** create new sheets using the **GAS Up menu**. The API needs to "know" the sheet is a GAS Up sheet to properly modify it. 
 
 ## The GAS Up menu
-The GAS Up menu, located in the Add-ons tab, consists of the following actions.
+The GAS Up menu, located in the Extensions dropdown, consists of the following actions.
 - **Create \*Root sheet** > Creates a "Table"-type sheet with some useful info about your GAS Up application.
 - **Create Sheet** >
   - **Table** > The default sheet-type, behaves _like_ a simple database with CRUD requests, keys and entries.
   - **Grid** > The other sheet option is more open-form, addressing the sheet directly, like a grid.
 - **Web app examples** > 
   - **GAS Up Starter** > Generates a front-end starter app with ready-to-go client-side code configured to this sheet. Keep reading for more about this! 
+- **Get static JSON** > 
+  - **gsheet.json** > Generates a complete .json file of all your google sheet's GAS Up sheets! 
+  - **gsheet.js** > Generates a complete .js file of all your google sheet's GAS Up sheets! 
 
 
 ----
@@ -42,10 +45,10 @@ Before generating your code. Let's make sure that your google sheet is open for 
 - Now, select the **Viewer** dropdown, and select: **Editor**
 
 Now that you've created a GAS Up sheet that can be edited by the API, we can generate some front-end code to start reading and updating your sheet!
-- Select: **Add-ons** > **GAS Up** > **Web app examples** > **GAS Up Starter** and download your generated `gas-up-starter.html` file.
+- Select: **Extensions** > **GAS Up** > **Web app examples** > **GAS Up Starter** and download your generated `gas-up-starter.html` file.
 
 ### Now, let's see what this app does!
-Opening the HTML file you just downloaded in your browser will show a very ugly/raw webpage. But, this webpage is connected to your Google Sheet! You now have a sample of a few requests to build-in: [read gsheet](https://github.com/robbobfrh84/gas-up/wiki/read-gsheet-%F0%9F%94%B5-%F0%9F%97%93), [create sheet](https://github.com/robbobfrh84/gas-up/wiki/create-sheet-%F0%9F%9F%A2-%F0%9F%94%96), [read sheet](https://github.com/robbobfrh84/gas-up/wiki/read-sheet-%F0%9F%94%B5-%F0%9F%94%96) and [create row](https://github.com/robbobfrh84/gas-up/wiki/create-row-%F0%9F%9F%A2-%F0%9F%9A%A3) 
+Opening the HTML file you just downloaded in your browser will show a very ugly/raw webpage. But, this webpage is connected to your Google Sheet! You now have a sample of a few requests built-in: [read gsheet](https://github.com/robbobfrh84/gas-up/wiki/read-gsheet-%F0%9F%94%B5-%F0%9F%97%93), [create sheet](https://github.com/robbobfrh84/gas-up/wiki/create-sheet-%F0%9F%9F%A2-%F0%9F%94%96), [read sheet](https://github.com/robbobfrh84/gas-up/wiki/read-sheet-%F0%9F%94%B5-%F0%9F%94%96) and [create row](https://github.com/robbobfrh84/gas-up/wiki/create-row-%F0%9F%9F%A2-%F0%9F%9A%A3) 
 - NOTE: for `read sheet` and `create row` you'll need get your sheet's ID. 
   - You can press the "Read Google Sheet" button on your web app and find the `sheetId` in the response textarea(example: `1356728355`).
   - This can be found at the end of the url when you have the sheet's tab selected in your Google Sheet. 
