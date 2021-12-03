@@ -31,6 +31,8 @@ We can now start manually building out our table. Let's start by adding some key
 - Now, simply add a color if you like. I like `cornflowerblue`
 - Lets add another entry to fill this out a bit... Here's how mine looks now. 
 
+<img src="https://storage.googleapis.com/gasup/guide_assets/table_entries.gif" />
+
 ...📍
 
 ## The GAS Up menu
