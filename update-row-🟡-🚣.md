@@ -26,9 +26,9 @@ gasup.update.row({
 ```
 
 # Increment a cells value using a type request 
-- Use 'increment' as a key, and the column key name as the value.
-- This example will add 1 to the age value for the specified rowId row. 
-- NOTE: only 1 'type' request at a time. 
+- Use 'increment' as the key and the column key name as the value.
+- This example will add one to the age value for the specified rowId row. 
+- NOTE: only one 'type' request at a time. 
 
 ```javascript
 gasup.update.row({
