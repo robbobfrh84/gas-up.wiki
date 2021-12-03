@@ -23,7 +23,7 @@ _Prerequisites: GAS Up uses Google Sheets and Google Apps Scripts, you'll need t
 
 🚨 WARNING: you **MUST** create new sheets using the **GAS Up menu**. The API needs to "know" the sheet is a GAS Up sheet to properly modify it. 
 
-#### Add some keys and entries 
+### Add some keys and entries 
 We can now start manually building out our table. Let's start by adding some keys in the yellow row after the rowId. Let's add `username` and `color`. 
 - So, our first row in yellow should have cells ` rowId | username | color |`.
 - Let's add an entry simply by typing `Bob` in row 2 under the username column. 
@@ -33,7 +33,6 @@ We can now start manually building out our table. Let's start by adding some key
 
 <img src="https://storage.googleapis.com/gasup/guide_assets/table_entries.gif" />
 
-...📍
 
 ## The GAS Up menu
 The GAS Up menu, located in the Extensions dropdown, consists of the following actions.
