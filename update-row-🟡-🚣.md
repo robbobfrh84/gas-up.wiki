@@ -25,7 +25,8 @@ gasup.update.row({
   .catch( error => console.log(error) )
 ```
 
-# Example updating using the "increment" value type
+# Increment a cells value using "increment" type request
+- This example will add 1 to the age value for the specified rowId row. 
 
 ```javascript
 gasup.update.row({
