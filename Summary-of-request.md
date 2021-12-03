@@ -34,7 +34,7 @@
 | --------- | ----------------- | ------------ | ------------ |
 | 🟢 create    | sheetId, row | appendTo | [create row](https://github.com/robbobfrh84/gas-up/wiki/create-row-%F0%9F%9F%A2-%F0%9F%9A%A3) |
 | 🔵 read      | sheetId, rowId | - | [read row](https://github.com/robbobfrh84/gas-up/wiki/read-row-%F0%9F%94%B5-%F0%9F%9A%A3) |
-| 🟡 update     | sheetId, rowId, row | - | [update row](https://github.com/robbobfrh84/gas-up/wiki/update-row-%F0%9F%9F%A1-%F0%9F%9A%A3) |
+| 🟡 update     | sheetId, rowId, row OR type | - | [update row](https://github.com/robbobfrh84/gas-up/wiki/update-row-%F0%9F%9F%A1-%F0%9F%9A%A3) |
 | 🔴 delete     | sheetId, rowId | - | [delete row](https://github.com/robbobfrh84/gas-up/wiki/delete-row-%F0%9F%94%B4-%F0%9F%9A%A3) |
 
 
