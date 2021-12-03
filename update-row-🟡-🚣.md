@@ -4,7 +4,7 @@
 - __sheetId__ ("string")
 - __rowId__ ("string")
 - __row__ ( {object} key("string") & value("string") )
-  - __row__ ( {object} key("string") & value("string") )
+  - OR: __type__ ( {object} key("string") & value("string") )
 
 <ins>Options</ins>: _no options_
 
