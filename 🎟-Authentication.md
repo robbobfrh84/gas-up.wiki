@@ -106,7 +106,9 @@ gasup.config = {
 - Now... let's go through each publicRequest from above.
 
 1st index: 
-- `{ request: "read",  scope: "gsheet" },`
+```javascript
+{ request: "read",  scope: "gsheet" },
+```
 - This allows the read gsheet request to pass. 
 - This only gives some basic info about all the sheets in the Google Sheet. 
 
