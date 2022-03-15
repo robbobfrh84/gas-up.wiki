@@ -3,8 +3,13 @@ Authentication for GAS Up is simplified down to three different levels. These ar
 - `single_user`: A password for requests to go through is required. But, specific pages / requests can be made public. 
 - `users`: Or, sheets with unique password requirements. ⚠️ NOTE: This feature is still under development.
 
-### How it works 
-When a new GAS Up sheet is created (example: creating a copy of **GAS Up starter**), a [DeveloperMetaData](https://developers.google.com/apps-script/reference/spreadsheet/developer-metadata) object called `gas_up_metadata` is checked for.  
+### How it works (🌿...A bit in the weeds here...🌿)
+- NOTE: If you are just creating a public app. This is just background and no action is required. 
+When a new GAS Up sheet is created (example: creating a copy of **GAS Up starter**), a [DeveloperMetadata](https://developers.google.com/apps-script/reference/spreadsheet/developer-metadata) object called `gas_up_metadata` is checked for. 
+- *If* that object doesn't exist AND no metaData Objects exits (This will not work if metadata is already present in the Google Sheet)... 
+- Then, a DeveloperMetadata object is created from the `gasup.config.gas_up_metadata` object found in the Apps Script of you google sheet.
+
+To see and modify this object, with your Google Sheet open, select: Extensions > App Script and find the `code.gs` (should be open open by default. 
 
 # Public
 bla bla ball 
