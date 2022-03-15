@@ -34,14 +34,14 @@ To make a single user app, we'll need to add a password to our gas_up_metaData o
 - Now, downloading the client-side "GAS Up Starter" example: Extensions > GAS Up > Web app example > GAS Up starter
 - Open your **Apps Script Editor** by selecting the Extentions tab and then **Apps Script**
 - The default page should be `code.gs` and there you'll see a `gasup.config` file that looks something like this (with probably a few other values). For our case, we're just interested and will ONLY be modifying the `gas_up_metadata` in this example...
-- ```javascript
+```javascript
 gasup.config = { 
   gas_up_metadata: { type: "public" }, // 🚨 TO BE CHANGED later...
 }
 ```
 
 At this point, your app is set to public and all requests will be allowed. So, now, let's modify the `gas_up_metadata` to be a a "single_user" app and require a `password` for all requests to be full-filled.
-- ```javascript
+```javascript
 gasup.config = { 
   gas_up_metadata: { 
     type: "single_user",
@@ -57,7 +57,7 @@ Now, and, this is VERY Important to remember, WHENEVER changing the gas_up_metad
 To do that, open the file `metadata.gs` in your Apps **Script Editor**
 - You'll see a few function here, we want to now run `rebuild_gas_up_metadata` 
 - To do that, find the dropdown tab that allows you to select which function to run. 
-- Select: `rebuild_gas_up_metadata`, then press the **> Run** button!\
+- Select: `rebuild_gas_up_metadata`, then press the **> Run** button!
 
 
 <img width="918" alt="Screen Shot 2022-03-15 at 8 56 13 AM" src="https://user-images.githubusercontent.com/15821138/158420796-64c60d46-85d1-406f-bbce-89a87329d206.png">
