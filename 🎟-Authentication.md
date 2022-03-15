@@ -57,8 +57,12 @@ Now, and, this is VERY Important to remember, WHENEVER changing the gas_up_metad
 To do that, open the file `metadata.gs` in your Apps **Script Editor**
 - You'll see a few function here, we want to now run `rebuild_gas_up_metadata` 
 - To do that, find the dropdown tab that allows you to select which function to run. 
-- Select: `rebuild_gas_up_metadata`, then press the **> Run** button!
-<img width="918" alt="Screen Shot 2022-03-15 at 8 56 13 AM" src="https://user-images.githubusercontent.com/15821138/158419532-128905d0-4886-4276-9190-fd177edc1937.png">
+- Select: `rebuild_gas_up_metadata`, then press the **> Run** button!\
+
+
+<img width="918" alt="Screen Shot 2022-03-15 at 8 56 13 AM" src="https://user-images.githubusercontent.com/15821138/158420796-64c60d46-85d1-406f-bbce-89a87329d206.png">
+
+
 
 Hurray!🥳 You're now ready to add a password to your client side to get access to your sheet!
 - Open the .html you downloaded before. 
