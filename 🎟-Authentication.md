@@ -51,7 +51,7 @@ gasup.config = {
 ```
 - And, Save your changes in the Apps Script Editor! 💾
 
-Now, and, this is VERY Important to remember, WHENEVER changing the gas_up_metadata. 
+Now, and, this is VERY Important to remember, WHENEVER changing the gas_up_metadata... 
 - We. Need. To. Rebuild. The. Metadata. 
 
 To do that, open the file `metadata.gs` in your Apps **Script Editor**
