@@ -3,7 +3,7 @@
 [Getting started](https://github.com/robbobfrh84/gas-up/wiki/getting-started)  
 [Summary of requests](https://github.com/robbobfrh84/gas-up/wiki/summary-of-request)  
 [Special "in-sheet" triggers](https://github.com/robbobfrh84/gas-up/wiki/Special-%22In-sheet%22-triggers) 
-[%F0%9F%8E%9F-Authentication](https://github.com/robbobfrh84/gas-up/wiki/%F0%9F%8E%9F-Authentication)
+[🎟 Authentication](https://github.com/robbobfrh84/gas-up/wiki/%F0%9F%8E%9F-Authentication)
 
 ### gsheet 🗓
 [🔵 read gsheet](https://github.com/robbobfrh84/gas-up/wiki/read-gsheet-%F0%9F%94%B5-%F0%9F%97%93)  
