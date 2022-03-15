@@ -29,7 +29,7 @@ gasup.config = {
 ```
 
 # Single User
-To make a single user app, we'll need to change our type and add a password to our `gas_up_metadata` object, rebuild that object and add the password to the client-side for requests to bee authenticated. We can also allow for specific requests and pages to be public. The following steps will walk you through how to do this by example. Starting with a new **GAS Up Starter** Google Sheet.
+To make a single user app, we'll need to change our type and add a password to our `gas_up_metadata` object, rebuild that object and add the password to the client-side for requests to be authenticated. We can also allow for specific requests and pages to be public. The following steps will walk you through how to do this by example. Starting with a new **GAS Up Starter** Google Sheet.
 - Start by copying a new version of the [GAS Up Starter](https://docs.google.com/spreadsheets/d/1uY1mA1tUGRR8kxuc9QdSL1u1ScNvhUvsidAd2yIEFz0/edit#gid=310584182) Google Sheet. 
 - Now, downloading the client-side "GAS Up Starter" example: Extensions > GAS Up > Web app example > GAS Up starter
 - Open your **Apps Script Editor** by selecting the Extensions tab and then **Apps Script**
