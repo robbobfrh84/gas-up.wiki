@@ -1,4 +1,3 @@
-# Authentication
 Authentication for GAS Up is simplified down to three different levels. These are set with the Google Sheet's  
 - `public`: all CRUD requests from the client are allowed
 - `single_user`: A password for requests to go through is required. But, specific pages / requests can be made public. 
