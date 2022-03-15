@@ -39,5 +39,6 @@ gasup.config = {
 }
 ```
 
-# Users [ ...🏗 Work In Progress 👷... ]
+# Users 
+### [ ...🏗 Work In Progress 👷... ]
 Handling multiple users in a GAS Up app is still being developed. 🧐 Check back soon for updates ✨!
