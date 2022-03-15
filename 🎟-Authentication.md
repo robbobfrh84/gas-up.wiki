@@ -14,7 +14,11 @@ gasup.config = {
 ```
 
 # Single User
-bla bla ball 
+To make a single user app, we'll need to add a password to our gas_up_metaData object, rebuild that object and add the password to the client-side for requests to bee authenticated. We can also allow for specific requests and pages to be public. 
+- Start with downloading the "GAS Up Starter" example: Extensions > GAS Up > Web app example > GAS Up starter
+- 
+
+
 ```javascript
 gasup.config = { 
   gsheetName: "🕵️ Private Single User App 🕵️",
