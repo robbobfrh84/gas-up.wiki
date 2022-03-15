@@ -3,6 +3,9 @@ Authentication for GAS Up is simplified down to three different levels. These ar
 - `single_user`: A password for requests to go through is required. But, specific pages / requests can be made public. 
 - `users`: Or, sheets with unique password requirements. ⚠️ NOTE: This feature is still under development.
 
+### How it works 
+When a new GAS Up sheet is created (example: creating a copy of **GAS Up starter**), a [DeveloperMetaData](https://developers.google.com/apps-script/reference/spreadsheet/developer-metadata) object called `gas_up_metadata` is checked for.  
+
 # Public
 bla bla ball 
 ```javascript
