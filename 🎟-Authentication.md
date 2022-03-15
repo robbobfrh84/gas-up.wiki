@@ -19,7 +19,7 @@ To see and modify this object, with your Google Sheet open, select: Extensions >
 If your GAS Up app was created by generating your client-side code from an example (like: GAS Up starter) this `gasup.config` object, its `gas_up_metadata` value area already set and generated✅. Meaning, your `public` app is ready to rock 🎸 !
 - However, if you are building your app from scratch. You will need to add this config with the gas_up_metadata value. And run the `rebuild_gas_up_metadata` function in your Apps Script Editor's `metadata.gs` file to "set" your app as public. 
 
-Here's an example of how a gas_up_metadata value is expected to _exactly_ look within the gasup.config object in your `code.gs` file...
+Here's an example of how a `gas_up_metadata` value is expected to _exactly_ look within the gasup.config object in your `code.gs` file...
 ```javascript
 gasup.config = { 
   gsheetName: "😎 Cool Public App 😎",
@@ -29,18 +29,40 @@ gasup.config = {
 ```
 
 # Single User
-To make a single user app, we'll need to add a password to our gas_up_metaData object, rebuild that object and add the password to the client-side for requests to bee authenticated. We can also allow for specific requests and pages to be public. 
-- Start with downloading the "GAS Up Starter" example: Extensions > GAS Up > Web app example > GAS Up starter
-- 
-
-
-```javascript
+To make a single user app, we'll need to add a password to our gas_up_metaData object, rebuild that object and add the password to the client-side for requests to bee authenticated. We can also allow for specific requests and pages to be public. The following steps will walk you through how to do this by example. Starting with a new **GAS Up Starter** Google Sheet.
+- Start By coping a new version of the [GAS Up Starter](https://docs.google.com/spreadsheets/d/1uY1mA1tUGRR8kxuc9QdSL1u1ScNvhUvsidAd2yIEFz0/edit#gid=310584182) Google Sheet. 
+- Now, downloading the client-side "GAS Up Starter" example: Extensions > GAS Up > Web app example > GAS Up starter
+- Open your **Apps Script Editor** by selecting the Extentions tab and then **Apps Script**
+- The default page should be `code.gs` and there you'll see a `gasup.config` file that looks something like this (with probably a few other values). For our case, we're just interested and will ONLY be modifying the `gas_up_metadata` in this example...
+- ```javascript
 gasup.config = { 
-  gsheetName: "🕵️ Private Single User App 🕵️",
-  gas_up_metadata: { type: "single_user" }, 
-  // ... ~
+  gas_up_metadata: { type: "public" }, // 🚨 TO BE CHANGED later...
 }
 ```
+
+At this point, your app is set to public and all requests will be allowed. So, now, let's modify the `gas_up_metadata` to be a a "single_user" app and require a `password` for all requests to be full-filled.
+- ```javascript
+gasup.config = { 
+  gas_up_metadata: { 
+    type: "single_user",
+    password: "12345"
+  }, 
+}
+```
+- And, Save your changes in the Apps Script Editor! 💾
+
+Now, and, this is VERY Important to remember, WHENEVER changing the gas_up_metadata. 
+- We. Need. To. Rebuild. The. Metadata. 
+
+To do that, open the file `metadata.gs` in your Apps **Script Editor**
+- You'll see a few function here, we want to now run `rebuild_gas_up_metadata` 
+- To do that, find the dropdown tab that allows you to select which function to run. 
+- Select: `rebuild_gas_up_metadata`, then press the **> Run** button!
+<img width="918" alt="Screen Shot 2022-03-15 at 8 56 13 AM" src="https://user-images.githubusercontent.com/15821138/158419532-128905d0-4886-4276-9190-fd177edc1937.png">
+
+Hurray!🥳 You're now ready to add a password to your client side to get access to your sheet!
+- Open the .html you downloaded before. 
+
 
 # Users 
 ### [ ...🏗 Work In Progress 👷... ]
