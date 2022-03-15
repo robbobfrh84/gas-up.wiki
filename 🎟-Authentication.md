@@ -10,7 +10,10 @@ When a new GAS Up sheet is created (example: creating a copy of **GAS Up starter
 - *If* that object doesn't exist AND no metaData Objects exits (This will not work if metadata is already present in the Google Sheet)... 
 - Then, a DeveloperMetadata object is created from the `gasup.config.gas_up_metadata` object found in the Apps Script of you google sheet.
 
-To see and modify this object, with your Google Sheet open, select: Extensions > App Script and find the `code.gs` (should be open open by default. 
+To see and modify this object, with your Google Sheet open, select: Extensions > Apps Script and find the `code.gs` (should be open open by default. 
+- If you change this `gas_up_metadata` object, you'll need to run a special command to "rebuild" the object. 
+  - See: `metaData.gs` Apps Script Editor
+- This will be required when creating and modifying a `single_user` or `users` authenticated app. See either of those sections below for more info.
 
 # Public
 bla bla ball 
