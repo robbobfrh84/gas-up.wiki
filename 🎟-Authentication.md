@@ -102,8 +102,8 @@ gasup.config = {
 }
 ```
 - 🚨 REMEMBER! We. Need. To. Rebuild. The. Metadata. 
-- the `publicRequests` value is an array and each index allows for a specific request to pass. 
-- Now... let's go through each publicRequest from above.
+- The `publicRequests` value is an array and each index allows for a specific request to pass. 
+- _...Now..._ let's go through each publicRequest from above.
 
 1st index: 
 ```javascript
@@ -118,17 +118,9 @@ gasup.config = {
   { sheetName: "test_table", sheetId: "476568141" },
 ]},
 ```
-- for `scope` sheet requests, we need to include a `sheets` array with a list of all sheets allow to be requested without a password. 
-- this must be done for each scope (as we will see in the 3rd index)
-- 🚨NOTE: It's important to remember that the sheetName AND sheetId MUST match! Otherwise, you'll get an error when requesting that page, even with a password. So be careful here...
-
-....
-
-At this point, the only other scope handled is `sheet`. Row and cell are not specified into an auth flow. You may find yourself just wanting to make a new page for specific rows to have more complicated authenticated values... like a page_hit_counter. 
-
+- For `scope` sheet requests, we need to include a `sheets` array with a list of all sheets allow to be requested without a password. 
+- NOTE: It's important to remember that the sheetName AND sheetId MUST match! Otherwise, you'll get an error when requesting that page, even with a password. So be careful here...
  
-
-
 
 # Users 
 ### [ ...🏗 Work In Progress 👷... ]
