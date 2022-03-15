@@ -83,7 +83,7 @@ const gasup = new Gasup({ deployId, id,
 When you save and open the modified `.html` file, you'll get access to your app like it's public again!
 
 ### Adding publicRequests to `single_user` GAS Up app. 
-If we want to protect our Google Sheet, but also allow "some" pages or requests to pass publiccally, we can do so by creating a `publicRequests` value for our `gasup.conifg.gas_up_metadata` object. 
+If we want to protect our Google Sheet, but also allow "some" pages or requests to pass publicly, we can do so by creating a `publicRequests` value for our `gasup.conifg.gas_up_metadata` object. 
 - Back in our App Script Editor, we can modify our config object to add public requests to look like this...
 ```javascript
 gasup.config = { 
@@ -91,7 +91,7 @@ gasup.config = {
     type: "single_user",
     password: "12345",
 
-    publicRequests: [ // ⭐️ Public Requests allow without password!
+    publicRequests: [ // ⭐️ Public requests allowed without password!
       { request: "read",  scope: "gsheet" },
       { request: "read",  scope: "sheet", sheets: [
         { sheetName: "test_table", sheetId: "476568141" },
@@ -101,6 +101,8 @@ gasup.config = {
   }, 
 }
 ```
+- the `publicRequests` value is an array and each index allows for a specific request to pass. 
+- NOTE: 🚨 Allowing read sheet is only one request and requires no id `{ request: "read",  scope: "gsheet" },`
 
 # Users 
 ### [ ...🏗 Work In Progress 👷... ]
