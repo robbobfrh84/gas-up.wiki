@@ -3,7 +3,7 @@ Authentication for GAS Up is simplified down to three different levels. These ar
 - `single_user`: A password for requests to go through is required. But, specific pages / requests can be made public. 
 - `users`: Or, sheets with unique password requirements. ⚠️ NOTE: This feature is still under development.
 
-### Public
+# Public
 bla bla ball 
 ```javascript
 gasup.config = { 
@@ -13,7 +13,7 @@ gasup.config = {
 }
 ```
 
-### Single User
+# Single User
 bla bla ball 
 ```javascript
 gasup.config = { 
@@ -23,5 +23,5 @@ gasup.config = {
 }
 ```
 
-### Users [ ...🏗 Work In Progress 👷... ]
+# Users [ ...🏗 Work In Progress 👷... ]
 Handling multiple users in a GAS Up app is still being developed. 🧐 Check back soon for updates ✨!
