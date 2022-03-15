@@ -16,7 +16,7 @@ To see and modify this object, with your Google Sheet open, select: Extensions >
 - This will be required when creating and modifying a `single_user` or `users` authenticated app. See either of those sections below for more info.
 
 # Public
-If your GAS Up app was created by generating your client-side code from an example (like: GAS Up starter) this `gasup.config` object and it's `gas_up_metadata` value area already set and generated. Meaning, your `public` app is ready to rock 🎸 !
+If your GAS Up app was created by generating your client-side code from an example (like: GAS Up starter) this `gasup.config` object, its `gas_up_metadata` value area already set and generated✅. Meaning, your `public` app is ready to rock 🎸 !
 - However, if you are building your app from scratch. You will need to add this config with the gas_up_metadata value. And run the `rebuild_gas_up_metadata` function in your Apps Script Editor's `metadata.gs` file to "set" your app as public. 
 
 Here's an example of how a gas_up_metadata value is expected to _exactly_ look within the gasup.config object in your `code.gs` file...
