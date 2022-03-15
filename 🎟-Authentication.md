@@ -78,6 +78,7 @@ const gasup = new Gasup({ deployId, id,
 })
 ```
 - YES, you can add this to the `gasup` object at any point. Making it an addition at any point, So the user can add it in the browser!
+  - Example; `gasup.app.password = "newPassword"`
 - BUT, for this example we'll just put it into the gasup.app directly. 
 
 When you save and open the modified `.html` file, you'll get access to your app like it's public again!
