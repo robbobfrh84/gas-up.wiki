@@ -40,7 +40,7 @@ gasup.config = {
 }
 ```
 
-At this point, your app is set to public and all requests will be allowed. So, now, let's modify the `gas_up_metadata` to be a a "single_user" app and require a `password` for all requests to be full-filled.
+At this point, your app is set to public and all requests will be allowed. So, now, let's modify the `gas_up_metadata` to be a "single_user" app and require a `password` for all requests to be full-filled.
 ```javascript
 gasup.config = { 
   gas_up_metadata: { 
@@ -55,7 +55,7 @@ Now, and, this is VERY Important to remember, WHENEVER changing the gas_up_metad
 - We. Need. To. Rebuild. The. Metadata. 
 
 To do that, open the file `metadata.gs` in your Apps **Script Editor**
-- You'll see a few function here, we want to now run `rebuild_gas_up_metadata` 
+- You'll see a few functions here, we want to now run `rebuild_gas_up_metadata` 
 - To do that, find the dropdown tab that allows you to select which function to run. 
 - Select: `rebuild_gas_up_metadata`, then press the **> Run** button!
 
@@ -66,6 +66,27 @@ To do that, open the file `metadata.gs` in your Apps **Script Editor**
 
 Hurray!🥳 You're now ready to add a password to your client side to get access to your sheet!
 - Open the .html you downloaded before. 
+- Now, you should get a `password not found` error when selecting **[ Read Google Sheet ]**
+
+Now, lets add the password to the client code...
+- Find where you create the gasup class in javascript
+- Should look like `const gasup = new Gasup({ deployId, id, app: { name: "My GAS Up App"} })`
+- Now, we need to modify this to add the password, to look like this...
+```javascript
+const gasup = new Gasup({ deployId, id,
+  app: {
+    name: "My GAS Up App",
+    password: "12345"
+  }
+})
+```
+- YES, you can add this to the `gasup` object at any point. Making it an addition at any point, So the user can add it in the browser!
+- BUT, for this example we'll just put it into the gasup.app directly. 
+
+When you save and open the modified `.html` file, you'll get access to your app like it's public again!
+
+### Adding publicRequests to `single_user` GAS Up apps. 
+-  
 
 
 # Users 
