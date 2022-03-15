@@ -119,7 +119,7 @@ gasup.config = {
   { sheetName: "test_table", sheetId: "476568141" },
 ]},
 ```
-- For `scope` sheet requests, we need to include a `sheets` array with a list of all sheets allow to be requested without a password. 
+- For `scope` sheet requests, we need to include a `sheets` array with a list of all sheets allowed to be requested without a password. 
 - NOTE: It's important to remember that the sheetName AND sheetId MUST match! Otherwise, you'll get an error when requesting that page, even with a password. So be careful here...
  
 
