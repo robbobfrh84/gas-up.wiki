@@ -12,7 +12,7 @@ When a new GAS Up sheet is created (example: creating a copy of **GAS Up starter
 
 To see and modify this object, with your Google Sheet open, select: Extensions > Apps Script and find the `code.gs` (should be open open by default). 
 - If you change this `gas_up_metadata` object, you'll need to run a special command to "rebuild" the object. 
-  - See: `metaData.gs` Apps Script Editor
+  - See: `metaData.gs` in the Apps Script Editor
 - This will be required when creating and modifying a `single_user` or `users` authenticated app. See either of those sections below for more info.
 
 # Public
