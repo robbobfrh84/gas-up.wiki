@@ -59,10 +59,7 @@ To do that, open the file `metadata.gs` in your Apps **Script Editor**
 - To do that, find the dropdown tab that allows you to select which function to run. 
 - Select: `rebuild_gas_up_metadata`, then press the **> Run** button!
 
-
 <img width="918" alt="Screen Shot 2022-03-15 at 8 56 13 AM" src="https://user-images.githubusercontent.com/15821138/158420796-64c60d46-85d1-406f-bbce-89a87329d206.png">
-
-
 
 Hurray!🥳 You're now ready to add a password to your client side to get access to your sheet!
 - Open the .html you downloaded before. 
@@ -85,9 +82,25 @@ const gasup = new Gasup({ deployId, id,
 
 When you save and open the modified `.html` file, you'll get access to your app like it's public again!
 
-### Adding publicRequests to `single_user` GAS Up apps. 
--  
+### Adding publicRequests to `single_user` GAS Up app. 
+If we want to protect our Google Sheet, but also allow "some" pages or requests to pass publiccally, we can do so by creating a `publicRequests` value for our `gasup.conifg.gas_up_metadata` object. 
+- Back in our App Script Editor, we can modify our config object to add public requests to look like this...
+```javascript
+gasup.config = { 
+  gas_up_metadata: { 
+    type: "single_user",
+    password: "12345",
 
+    publicRequests: [ // ⭐️ Public Requests allow without password!
+      { request: "read",  scope: "gsheet" },
+      { request: "read",  scope: "sheet", sheets: [
+        { sheetName: "test_table", sheetId: "476568141" },
+      ]},
+    ],
+
+  }, 
+}
+```
 
 # Users 
 ### [ ...🏗 Work In Progress 👷... ]
