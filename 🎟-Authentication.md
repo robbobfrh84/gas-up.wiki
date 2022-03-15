@@ -33,7 +33,6 @@ To make a single user app, we'll need to change our type and add a password to o
 - Start by copying a new version of the [GAS Up Starter](https://docs.google.com/spreadsheets/d/1uY1mA1tUGRR8kxuc9QdSL1u1ScNvhUvsidAd2yIEFz0/edit#gid=310584182) Google Sheet. 
 - Now, download the client-side "GAS Up Starter" example. 
   - Select: Extensions > GAS Up > Web app example > GAS Up starter
-- Open your **Apps Script Editor** by selecting the Extensions tab and then **Apps Script**
 - The default page should be `code.gs` and there you'll see a `gasup.config` file that looks something like this (with probably a few other values). For our case, we're just interested and will ONLY be modifying the `gas_up_metadata` in this example...
 ```javascript
 gasup.config = { 
